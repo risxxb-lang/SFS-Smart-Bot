@@ -1,0 +1,162 @@
+[
+  {
+    "id": "college_overview",
+    "category": "overview",
+    "title": "About SFS College",
+    "content": "St. Francis de Sales College (Autonomous), Bengaluru, also known as SFS College, is one of the leading institutions of higher education in Bengaluru, Karnataka. It was founded in 2004 with the vision of Excellence, Efficiency, and Transformation. The college is run by the Missionaries of St. Francis de Sales (MSFS) of the South West India Province. It is accredited with an A grade by NAAC, approved by AICTE, certified by ISO, permanently affiliated with Bangalore University, and was awarded autonomous status in 2024.",
+    "keywords": ["about", "overview", "history", "sfs college", "autonomous", "bangalore university", "naac", "aicte", "iso", "founded", "msfs"],
+    "source": "https://www.sfscollege.in/about.php"
+  },
+  {
+    "id": "vision_mission",
+    "category": "vision",
+    "title": "Vision and Mission",
+    "content": "Vision: Excellence, Efficiency, Transformation. Mission: Love of God and service to humanity.",
+    "keywords": ["vision", "mission", "excellence", "efficiency", "transformation", "service", "values"],
+    "source": "https://www.sfscollege.in/vision.php"
+  },
+  {
+    "id": "admissions_process",
+    "category": "admissions",
+    "title": "Admission Process and Guidelines",
+    "content": "Applications must be complete and accurate. Candidates are shortlisted and selected candidates appear for a personal interview on the college premises. After counselling or interview, selected candidates are enrolled after paying the fee as per the fee structure. Final admission is subject to University approval. Incomplete applications will not be processed. The applicant should be personally present for admission along with the parent or guardian.",
+    "keywords": ["admission", "admissions", "apply", "application", "join", "selection", "interview", "counselling", "process", "guidelines"],
+    "source": "https://www.sfscollege.in/Admissionprocess_gudience.php"
+  },
+  {
+    "id": "admissions_eligibility",
+    "category": "admissions",
+    "title": "Admission Eligibility",
+    "content": "For undergraduate admission, the official FAQ states that applicants need High School and Higher Secondary mark statements from a recognized State Board or University in India or abroad with minimum 50% marks for General Merit candidates and 45% for SC/ST candidates. Private, correspondence, or open school candidates are not eligible unless permitted by Bangalore University.",
+    "keywords": ["eligibility", "minimum qualification", "marks", "50", "45", "graduate program", "ug", "undergraduate", "puc", "class xii"],
+    "source": "https://www.sfscollege.in/faq.php"
+  },
+  {
+    "id": "admissions_documents",
+    "category": "admissions",
+    "title": "Documents Required for Admission",
+    "content": "For UG courses, Karnataka students need Class X/SSLC marks card, PUC/+2/Class XII or equivalent marks cards, conduct certificate, transfer certificate, six passport size photographs in formal dress, and caste certificate if applicable. Non-Karnataka students also need migration certificate and caste/income certificate if applicable. Foreign students need equivalent mark statements, testimonial, conduct certificate, ten passport size photographs, birth certificate, residential certificate, provisional eligibility certificate, valid student visa, and attested passport copy.",
+    "keywords": ["documents", "marks card", "transfer certificate", "migration certificate", "conduct certificate", "passport", "visa", "admission documents"],
+    "source": "https://www.sfscollege.in/Admissionprocess_gudience.php"
+  },
+  {
+    "id": "courses_overview",
+    "category": "courses",
+    "title": "Programmes Offered",
+    "content": "SFS College lists undergraduate and postgraduate programmes including BSc combinations, BCA, BBA Regular, BA combinations, BCom Regular, BBA specializations such as Human Resource, Marketing and Business Analytics, MCA, MSc Psychology, MA Economics, MSc Mathematics, MCom, MSW, and PGD-NICW.",
+    "keywords": ["courses", "programmes", "programs", "degree", "bca", "bba", "bcom", "bsc", "ba", "mca", "mcom", "msw", "msc", "ma", "departments"],
+    "source": "https://www.sfscollege.in/"
+  },
+  {
+    "id": "course_bca",
+    "category": "courses",
+    "title": "BCA",
+    "content": "BCA at SFS College is offered by the Computer Science & Applications Department. The department focuses on modern technology, hands-on learning, real-world problem solving, software development, AI, data science, web technologies, and cybersecurity. Course duration is 3 years. BCA eligibility is completion of the two-year Pre-University course from Karnataka state or an equivalent qualification recognized by the government. The page lists BCA Data Science, BCA AI/ML, and BCA Cybersecurity.",
+    "keywords": ["bca", "computer applications", "coding", "programming", "software", "data science", "ai", "machine learning", "cybersecurity", "eligibility"],
+    "source": "https://www.sfscollege.in/bca_dep_of_sci.php"
+  },
+  {
+    "id": "course_bba",
+    "category": "courses",
+    "title": "BBA Regular",
+    "content": "The BBA program at SFS College builds aspiring business leaders with management principles, business ethics, entrepreneurship, workshops, guest lectures, industrial visits, and co-curricular activities. It includes areas such as marketing, finance, and human resource management. The duration is three years full-time. Eligibility is a pre-university qualification from a recognized institution.",
+    "keywords": ["bba", "business", "management", "finance", "marketing", "human resource", "entrepreneurship", "eligibility"],
+    "source": "https://www.sfscollege.in/bba_regular.php"
+  },
+  {
+    "id": "course_bcom",
+    "category": "courses",
+    "title": "BCom Regular",
+    "content": "BCom Regular is a three-year undergraduate course, with a four-year option for BCom Honours, that trains students for commerce and finance roles. Students study core subjects related to commerce and finance and may choose electives, especially finance and accounts, as per university norms. Specializations include Accounts, Taxation, and Finance, with professional certification options such as CA, ACCA, and CMA.",
+    "keywords": ["bcom", "commerce", "accounts", "taxation", "finance", "ca", "acca", "cma", "eligibility"],
+    "source": "https://www.sfscollege.in/bcom_regular.php"
+  },
+  {
+    "id": "course_bsc",
+    "category": "courses",
+    "title": "BSc Programmes",
+    "content": "BSc is a three-year undergraduate programme, with a four-year Honours option, under Bangalore University. SFS lists combinations including Mathematics-Computer Science, Mathematics-Physics, Mathematics-Chemistry, Computer Science-Psychology, Computer Science-Electronics, Physics-Chemistry, and Chemistry-Mathematics. Eligibility is pass in 10+2/Pre-University/equivalent course recognized by Bangalore University.",
+    "keywords": ["bsc", "science", "mathematics", "physics", "chemistry", "electronics", "psychology", "computer science", "eligibility"],
+    "source": "https://www.sfscollege.in/bsc_dept_of_sci.php"
+  },
+  {
+    "id": "course_mca",
+    "category": "courses",
+    "title": "MCA",
+    "content": "MCA at SFS College has a duration of 2 years. Eligibility is any degree of minimum 3 years duration (10+2+3) from Bangalore University or equivalent with minimum 50% aggregate, provided the candidate has studied Mathematics, Computer Science, Business Mathematics, Statistics, Computer Applications, or Electronics at PUC/HSC or degree level. Relaxation for SC/ST and Group I applies as per university norms.",
+    "keywords": ["mca", "master of computer applications", "computer", "postgraduate", "eligibility", "mathematics", "statistics"],
+    "source": "https://www.sfscollege.in/mca_dep.php"
+  },
+  {
+    "id": "course_mcom",
+    "category": "courses",
+    "title": "MCom",
+    "content": "The PG Department of Commerce started in 2016. The MCom department aims to prepare lecturers, entrepreneurs, corporate professionals, and researchers in commerce. The specialization offered is Accounting and Taxation. The department conducts certificate courses, skill development programmes, extension activities, and outbound training.",
+    "keywords": ["mcom", "commerce", "postgraduate", "accounting", "taxation", "research", "entrepreneur"],
+    "source": "https://www.sfscollege.in/Mcom_regular.php"
+  },
+  {
+    "id": "course_msw",
+    "category": "courses",
+    "title": "MSW",
+    "content": "The Master of Social Work program at SFS College prepares competent, ethical, and socially responsible professionals. It combines classroom learning, fieldwork training, research, counselling, community development, social welfare policy study, leadership, and analytical thinking. Duration is two years full-time. The listed specialization is Medical & Psychiatric Social Work.",
+    "keywords": ["msw", "social work", "counselling", "community", "medical", "psychiatric", "fieldwork"],
+    "source": "https://www.sfscollege.in/MSW.php"
+  },
+  {
+    "id": "library",
+    "category": "library",
+    "title": "College Library",
+    "content": "The SFS College library provides access to printed resources such as books and journals, electronic journals, and online databases. The library stock increases by approximately 1,000 books a year and it subscribes to over 100 current periodicals plus electronic journals and databases. It has circulation rules for books and bound journals, reference-only materials, library access control, user computers, photocopying, inter-library loan, and a code of conduct.",
+    "keywords": ["library", "books", "journals", "periodicals", "reading room", "digital library", "opac", "database", "photocopy", "resources"],
+    "source": "https://www.sfscollege.in/Library_Facilities.php"
+  },
+  {
+    "id": "hostel",
+    "category": "hostel",
+    "title": "Hostel Facilities",
+    "content": "The official FAQ says SFS College has separate hostels for men on campus and women just outside the campus. The hostel page lists Boys Hostel and Girls Hostel options. Boys hostel entries include Mermier Hostel room types such as 3 sharing, 4 and 5 sharing, and 2 sharing non-AC rooms. Girls hostel options listed include Holy Spirit Sisters, Arunodaya Hostel, and Ashakiran Girls Hostel near Electronics City.",
+    "keywords": ["hostel", "accommodation", "residence", "rooms", "boys hostel", "girls hostel", "mermier", "holy spirit", "arunodaya", "ashakiran"],
+    "source": "https://www.sfscollege.in/Hostel.php"
+  },
+  {
+    "id": "placements",
+    "category": "placements",
+    "title": "Centre for Training & Placement",
+    "content": "The Centre for Training & Placement (CTP) at SFS College prepares students for global workplace opportunities through training, industry exposure, internships, live projects, corporate interactions, and placement drives. The placement officer listed is Mr. Jai Ganesh Bala, phone 8971583955, email placementofficer@sfscollege.in. CTP works with sectors including IT & ITeS, BFSI, retail and e-commerce, manufacturing, analytics and consulting, media, advertising, hospitality, and service sectors.",
+    "keywords": ["placement", "placements", "career", "jobs", "recruiters", "campus interview", "training", "internship", "ctp", "placement officer"],
+    "source": "https://www.sfscollege.in/Placement.php"
+  },
+  {
+    "id": "sports_facilities",
+    "category": "facilities",
+    "title": "Sports and Gym Facilities",
+    "content": "SFS College states that students practise sports every day after college hours on campus. It offers cash awards for national and international representation, special scholarships for students who excel in sports, and national-level coaches for training. Facilities include 4 basketball courts, 2 volleyball courts, 2 badminton courts, cricket practice pitch, cricket ground, football ground, football practice ground, softball practice ground, baseball practice ground, kho-kho practice ground, kabaddi practice ground, and indoor games such as chess, carrom, and table tennis. The college maintains a multi-gym facility in the basement.",
+    "keywords": ["sports", "games", "gym", "basketball", "volleyball", "badminton", "cricket", "football", "kho-kho", "kabaddi", "chess", "carrom", "table tennis", "facilities"],
+    "source": "https://www.sfscollege.in/Sports_Cultural_Facilities.php"
+  },
+  {
+    "id": "campus_facilities",
+    "category": "facilities",
+    "title": "Campus and Cultural Facilities",
+    "content": "The college lists cultural and activity facilities including Open Auditorium with 4000 seating capacity, New Auditorium with 1800 seating capacity, Auditorium with 300 seating capacity, green rooms, backstage, men's and women's toilets, cultural store room, non-AC conference and seminar halls, AC conference rooms, AC seminar hall, girls common room, boys common room, and a music area for keyboard, guitar, drums, and singing practice.",
+    "keywords": ["campus", "facilities", "auditorium", "conference", "seminar", "common room", "music", "cultural", "infrastructure", "lab", "academic facilities"],
+    "source": "https://www.sfscollege.in/Sports_Cultural_Facilities.php"
+  },
+  {
+    "id": "contact",
+    "category": "contact",
+    "title": "Official Contact Details",
+    "content": "Principal: principal@sfscollege.in. Vice-Principal: vp@sfscollege.in. Academic/University/Documents Verification: sfscollege@rediffmail.com, academicoffice@sfscollege.in, 080-27834611, +91 70223 70014. Admissions: admission@sfscollege.in, +91 80881 40679, +91 96324 15082. Counselling/Grievances: counselling@sfscollege.in, +91 70223 70051. Jobs/Resumes: hr@sfscollege.in, 080-27836165, +91 95919 81063. College office hours are Monday-Friday 8.00am to 4.00pm and Saturday 8.00am to 1.00pm.",
+    "keywords": ["contact", "phone", "mobile", "call", "email", "mail", "office", "principal", "admission contact", "number", "timings", "hours"],
+    "source": "https://www.sfscollege.in/Contact.php"
+  },
+  {
+    "id": "location",
+    "category": "location",
+    "title": "College Location",
+    "content": "Official address: St Francis de Sales College (Autonomous), Electronics City Post, Bengaluru, Karnataka - 560 100, India. Official website: https://www.sfscollege.in/.",
+    "keywords": ["location", "address", "where", "directions", "navigate", "map", "google maps", "campus location", "electronics city", "bengaluru"],
+    "source": "https://www.sfscollege.in/Contact.php"
+  }
+]

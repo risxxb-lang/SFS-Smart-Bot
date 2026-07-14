@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="SFS Smart Bot - Your Smart Guide to SFS College">
+  <title>SFS Smart Bot</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/sfs_logo.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Quick actions" data-i18n-attr="aria-label:quick_actions">
+      <div class="sidebar-head">
+        <img src="{{ url_for('static', filename='images/sfs_logo.png') }}" alt="SFS College logo" class="sidebar-logo">
+        <div>
+          <p class="eyebrow">SFS College</p>
+          <h2 data-i18n="quick_actions">Quick Actions</h2>
+        </div>
+      </div>
+      <nav class="quick-grid" id="quickActions">
+        <button type="button" data-topic="admissions" data-prompt="Tell me about admissions" data-i18n="admissions">Admissions</button>
+        <button type="button" data-topic="courses" data-prompt="What courses are available?" data-i18n="courses">Courses</button>
+        <button type="button" data-topic="courses" data-prompt="Tell me about departments at SFS College" data-i18n="departments">Departments</button>
+        <button type="button" data-topic="placements" data-prompt="Tell me about placements" data-i18n="placements">Placements</button>
+        <button type="button" data-topic="hostel" data-prompt="What hostel facilities are available?" data-i18n="hostel">Hostel</button>
+        <button type="button" data-topic="library" data-prompt="Does SFS have a library?" data-i18n="library">Library</button>
+        <button type="button" data-topic="facilities" data-prompt="Tell me about campus facilities" data-i18n="facilities">Facilities</button>
+        <button type="button" data-topic="facilities" data-prompt="What sports facilities are available?" data-i18n="campus">Campus</button>
+        <button type="button" data-topic="location" data-prompt="Where is the college?" data-i18n="location">Location</button>
+        <button type="button" data-topic="contact" data-prompt="Give me the college contact number" data-i18n="contact">Contact</button>
+        <button type="button" data-topic="admissions" data-prompt="Show admission FAQ" data-i18n="faq">FAQ</button>
+      </nav>
+      <div class="sidebar-note">
+        <span class="status-dot"></span>
+        <span data-i18n="official_info">Grounded in official SFS information</span>
+      </div>
+    </aside>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+    <main class="chat-panel">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" type="button" aria-label="Open quick actions" title="Open quick actions" data-i18n-attr="aria-label:open_quick_actions;title:open_quick_actions">
+          <span></span><span></span><span></span>
+        </button>
+        <img src="{{ url_for('static', filename='images/sfs_logo.png') }}" alt="SFS College logo" class="brand-logo">
+        <div class="brand-copy">
+          <h1>SFS Smart Bot</h1>
+          <p data-i18n="tagline">Your Smart Guide to SFS College</p>
+        </div>
+        <div class="topbar-spacer"></div>
+        <div class="status-pill" aria-label="Bot status" data-i18n-attr="aria-label:bot_status"><span class="status-dot"></span><span data-i18n="online">Online</span></div>
+        <button class="language-trigger" id="languageTrigger" type="button" aria-haspopup="dialog" aria-expanded="false">
+          <span aria-hidden="true">🌐</span>
+          <span id="selectedLanguageName">English</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <button class="appointment-button" id="appointmentButton" type="button" data-i18n="book_appointment">Book Appointment</button>
+        <button class="end-button" id="endChatButton" type="button" data-i18n="end_chat">End Chat</button>
+      </header>
+
+      <section class="messages-wrap" id="messagesWrap" aria-live="polite">
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <form class="composer" id="chatForm" autocomplete="off">
+        <label class="sr-only" for="messageInput" data-i18n="input_label">Ask me anything about SFS College</label>
+        <textarea id="messageInput" maxlength="1200" rows="1" placeholder="Ask me anything about SFS College..."></textarea>
+        <button id="sendButton" type="submit" aria-label="Send message" data-i18n="send" data-i18n-attr="aria-label:send_message">Send</button>
+      </form>
+
+      <footer class="footer">
+        <span>© 2026 SFS Smart Bot</span>
+        <span data-i18n="created_by">Created by Rishab Vishwakarma</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="languageModal" hidden>
+    <div class="modal language-modal" role="dialog" aria-modal="true" aria-labelledby="languageModalTitle">
+      <div class="modal-head">
+        <h2 id="languageModalTitle" data-i18n="choose_language">Choose Language</h2>
+        <button type="button" class="close-button" id="closeLanguage" aria-label="Close" data-i18n-attr="aria-label:close">×</button>
+      </div>
+      <input class="language-search" id="languageSearch" type="search" autocomplete="off" placeholder="Search languages" data-i18n-attr="placeholder:search_languages">
+      <div class="language-list" id="languageList"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="appointmentModal" hidden>
+    <div class="modal appointment-modal" role="dialog" aria-modal="true" aria-labelledby="appointmentModalTitle">
+      <div class="modal-head">
+        <h2 id="appointmentModalTitle" data-i18n="book_appointment_title">Book an Appointment</h2>
+        <button type="button" class="close-button" id="closeAppointment" aria-label="Close" data-i18n-attr="aria-label:close">×</button>
+      </div>
+      <form id="appointmentForm" novalidate>
+        <fieldset>
+          <legend data-i18n="meeting_question">How would you like to meet?</legend>
+          <label><input type="radio" name="meeting_type" value="Online Meeting"> <span data-i18n="online_meeting">Online Meeting</span></label>
+          <label><input type="radio" name="meeting_type" value="Campus Visit"> <span data-i18n="campus_visit">Campus Visit</span></label>
+        </fieldset>
+        <div class="form-grid">
+          <label><span data-i18n="full_name">Full Name</span><input name="full_name" maxlength="100" autocomplete="name"></label>
+          <label><span data-i18n="email_address">Email Address</span><input name="email" type="email" maxlength="120" autocomplete="email"></label>
+          <label><span data-i18n="phone_number">Phone Number</span><input name="phone" maxlength="24" autocomplete="tel"></label>
+          <label><span data-i18n="purpose">Purpose of Appointment</span>
+            <select name="purpose">
+              <option value="" data-i18n="select_purpose">Select purpose</option>
+              <option value="Admission Enquiry" data-i18n="admission_enquiry">Admission Enquiry</option>
+              <option value="Course Enquiry" data-i18n="course_enquiry">Course Enquiry</option>
+              <option value="Campus Visit" data-i18n="campus_visit">Campus Visit</option>
+              <option value="General Enquiry" data-i18n="general_enquiry">General Enquiry</option>
+              <option value="Other" data-i18n="other">Other</option>
+            </select>
+          </label>
+          <label><span data-i18n="preferred_date">Preferred Date</span><input name="preferred_date" type="date"></label>
+          <label><span data-i18n="preferred_time">Preferred Time</span><input name="preferred_time" type="time"></label>
+          <label class="full-span"><span data-i18n="optional_message">Optional Message</span><textarea name="message" maxlength="500" rows="3"></textarea></label>
+        </div>
+        <p class="form-error" id="appointmentError" hidden></p>
+        <p class="form-success" id="appointmentSuccess" hidden></p>
+        <div class="appointment-address" id="appointmentAddress" hidden></div>
+        <div class="modal-actions">
+          <button type="button" class="secondary-button" id="cancelAppointment" data-i18n="cancel">Cancel</button>
+          <button type="submit" class="primary-button" id="submitAppointment" data-i18n="submit_request">Submit Request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="endModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="endModalTitle">
+      <h2 id="endModalTitle" data-i18n="end_confirm_title">Are you sure you want to end this conversation?</h2>
+      <div class="modal-actions">
+        <button type="button" class="secondary-button" id="cancelEnd" data-i18n="cancel">Cancel</button>
+        <button type="button" class="danger-button" id="confirmEnd" data-i18n="end_chat_confirm">End Chat</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

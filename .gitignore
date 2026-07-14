@@ -1,0 +1,13 @@
+.env
+.venv/
+.deps/
+venv/
+env/
+__pycache__/
+*.py[cod]
+instance/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

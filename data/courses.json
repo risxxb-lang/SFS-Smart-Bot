@@ -1,0 +1,72 @@
+[
+  {
+    "code": "bca",
+    "name": "BCA (Bachelor of Computer Applications)",
+    "department": "Computer Science & Applications",
+    "duration": "3 years",
+    "eligibility": "Two-year Pre-University course from Karnataka state or an equivalent qualification recognized by the government. Students from other states and foreign countries may apply subject to state and central government guidelines.",
+    "description": "The department uses hands-on learning and industry-aligned curriculum across software development, AI, data science, web technologies, and cybersecurity.",
+    "specializations": ["Data Science", "Artificial Intelligence & Machine Learning", "Cybersecurity"],
+    "source": "https://www.sfscollege.in/bca_dep_of_sci.php"
+  },
+  {
+    "code": "bba",
+    "name": "BBA Regular",
+    "department": "School of Business and Management",
+    "duration": "3 years full-time",
+    "eligibility": "Pre-university qualification from a recognized institution.",
+    "description": "The BBA program builds a foundation in management principles, business ethics, entrepreneurship, marketing, finance, and human resource management.",
+    "specializations": ["Digital Marketing", "AI & Data Analytics", "Fintech & Banking Services", "Strategic Management", "CA", "CMA", "International Cultural Immersion Trip"],
+    "source": "https://www.sfscollege.in/bba_regular.php"
+  },
+  {
+    "code": "bcom",
+    "name": "BCom Regular",
+    "department": "School of Commerce",
+    "duration": "3 years / 4 years",
+    "eligibility": "Pass in qualifying pre-university or equivalent course, subject to admission guidelines.",
+    "description": "BCom trains students in commerce and finance with elective options such as finance and accounts.",
+    "specializations": ["Accounts", "Taxation", "Finance", "CA", "ACCA", "CMA"],
+    "source": "https://www.sfscollege.in/bcom_regular.php"
+  },
+  {
+    "code": "bsc",
+    "name": "BSc Programmes",
+    "department": "School of Sciences",
+    "duration": "3 years / 4 years",
+    "eligibility": "Pass in 10+2/Pre-University Course/equivalent course recognized by Bangalore University.",
+    "description": "BSc offers scientific subject combinations with classroom learning, practical sessions, assignments, seminars, internships, and research-oriented training.",
+    "specializations": ["Mathematics - Computer Science", "Mathematics - Physics", "Mathematics - Chemistry", "Computer Science - Psychology", "Computer Science - Electronics", "Physics - Chemistry", "Chemistry - Mathematics"],
+    "source": "https://www.sfscollege.in/bsc_dept_of_sci.php"
+  },
+  {
+    "code": "mca",
+    "name": "MCA (Master of Computer Applications)",
+    "department": "Computer Science & Applications",
+    "duration": "2 years",
+    "eligibility": "Any degree of minimum 3 years duration (10+2+3) with minimum 50% aggregate, with Mathematics / Computer Science / Business Mathematics / Statistics / Computer Applications / Electronics at PUC/HSC or degree level. Relaxation applies for SC/ST and Group I as per university norms.",
+    "description": "Postgraduate computer applications programme for students with the required computing or mathematics background.",
+    "specializations": [],
+    "source": "https://www.sfscollege.in/mca_dep.php"
+  },
+  {
+    "code": "mcom",
+    "name": "MCom",
+    "department": "PG Department of Commerce",
+    "duration": "2 years",
+    "eligibility": "Commerce graduate eligibility as per admission and university norms.",
+    "description": "The MCom department began in 2016 and focuses on advanced commerce, critical thinking, analytical skills, practical knowledge, research, innovation, and ethical leadership.",
+    "specializations": ["Accounting and Taxation"],
+    "source": "https://www.sfscollege.in/Mcom_regular.php"
+  },
+  {
+    "code": "msw",
+    "name": "MSW (Master of Social Work)",
+    "department": "Social Work",
+    "duration": "2 years full-time",
+    "eligibility": "Undergraduate degree with at least 50% aggregate marks from any UGC/AIU-recognised university. SC/ST candidates may apply with 45% aggregate marks as per reservation norms.",
+    "description": "MSW prepares ethical and socially responsible professionals through classroom learning, fieldwork, research, counselling, community development, and social welfare policy study.",
+    "specializations": ["Medical & Psychiatric Social Work"],
+    "source": "https://www.sfscollege.in/MSW.php"
+  }
+]

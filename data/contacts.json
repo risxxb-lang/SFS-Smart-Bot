@@ -1,0 +1,37 @@
+{
+  "college_name": "St Francis de Sales College (Autonomous)",
+  "address": "St Francis de Sales College (Autonomous), Electronics City Post, Bengaluru, Karnataka - 560 100, India",
+  "admissions": {
+    "email": "admission@sfscollege.in",
+    "phones": ["+91 80881 40679", "+91 96324 15082"]
+  },
+  "academic_office": {
+    "emails": ["sfscollege@rediffmail.com", "academicoffice@sfscollege.in"],
+    "phones": ["080-27834611", "+91 70223 70014"]
+  },
+  "principal": {
+    "email": "principal@sfscollege.in"
+  },
+  "vice_principal": {
+    "email": "vp@sfscollege.in"
+  },
+  "counselling_grievances": {
+    "email": "counselling@sfscollege.in",
+    "phone": "+91 70223 70051"
+  },
+  "placement": {
+    "officer": "Mr. Jai Ganesh Bala",
+    "email": "placementofficer@sfscollege.in",
+    "phone": "8971583955"
+  },
+  "jobs_resumes": {
+    "email": "hr@sfscollege.in",
+    "phones": ["080-27836165", "+91 95919 81063"]
+  },
+  "office_hours": {
+    "monday_to_friday": "8.00am to 4.00pm",
+    "saturday": "8.00am to 1.00pm"
+  },
+  "website": "https://www.sfscollege.in/",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=St%20Francis%20de%20Sales%20College%20Autonomous%20Electronics%20City%20Bengaluru"
+}
